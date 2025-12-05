@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les Serpents - Encyclopédie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Site principal -->
+    <div id="mainSite" class="container">
+        <header>
+            <h1>Les Serpents</h1>
+            <p class="subtitle">Découvrez le monde fascinant des serpents</p>
+        </header>
+
+        <main>
+            <section class="info-section">
+                <h2>Qu'est-ce qu'un serpent ?</h2>
+                <p>Les serpents sont des reptiles carnivores au corps cylindrique et allongé, dépourvus de membres apparents. On compte actuellement plus de 3 400 espèces de serpents réparties dans le monde entier.</p>
+            </section>
+
+            <section class="info-section">
+                <h2>Caractéristiques principales</h2>
+                <ul>
+                    <li><strong>Peau écailleuse</strong> : Les serpents muent régulièrement pour grandir</li>
+                    <li><strong>Langue bifide</strong> : Utilisée pour "goûter" l'air et détecter les proies</li>
+                    <li><strong>Pas de paupières</strong> : Leurs yeux sont protégés par une écaille transparente</li>
+                    <li><strong>Mâchoire flexible</strong> : Leur permet d'avaler des proies plus grosses qu'eux</li>
+                </ul>
+            </section>
+
+            <section class="info-section">
+                <h2>Espèces célèbres</h2>
+                <div class="species-grid">
+                    <div class="species-card">
+                        <h3>Python Royal</h3>
+                        <p>Serpent non-venimeux d'Afrique, très populaire comme animal de compagnie.</p>
+                    </div>
+                    <div class="species-card">
+                        <h3>Cobra</h3>
+                        <p>Serpent venimeux reconnaissable à sa capuche déployée en cas de menace.</p>
+                    </div>
+                    <div class="species-card">
+                        <h3>Anaconda</h3>
+                        <p>Le plus gros serpent du monde, pouvant atteindre 9 mètres de long.</p>
+                    </div>
+                    <div class="species-card">
+                        <h3>Vipère</h3>
+                        <p>Serpent venimeux présent en Europe, avec des crochets à venin mobiles.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="info-section">
+                <h2>Le saviez-vous ?</h2>
+                <p>Les serpents existent depuis plus de 100 millions d'années !</p>
+                <p>Certains serpents peuvent jeûner pendant plusieurs mois.</p>
+                <p>Le serpent le plus venimeux est le Taïpan du désert d'Australie.</p>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2024 Les Serpents - Encyclopédie en ligne</p>
+        </footer>
+
+        <!-- Pomme secrète -->
+        <div id="secretApple" class="secret-apple">🍎</div>
+    </div>
+
+    <!-- Jeu caché -->
+    <div id="gameContainer" class="game-container">
+        <div class="game-wrapper">
+            <div class="main-container">
+                <h1>🐍 Snake Game</h1>
+                
+                <div class="controls-panel">
+                    <div class="control-group">
+                        <label>Vitesse</label>
+                        <div class="control-buttons">
+                            <button class="control-btn speed-btn" data-speed="200">Lent</button>
+                            <button class="control-btn speed-btn active" data-speed="120">Moyen</button>
+                            <button class="control-btn speed-btn" data-speed="60">Rapide</button>
+                        </div>
+                    </div>
+                    
+                    <div class="control-group">
+                        <label>Difficulté</label>
+                        <div class="control-buttons">
+                            <button class="control-btn food-btn active" data-food="1">Petite faim</button>
+                            <button class="control-btn food-btn" data-food="2">Mangeur</button>
+                            <button class="control-btn food-btn" data-food="3">Grand gourmand</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <canvas id="gameCanvas" width="400" height="400"></canvas>
+                <div id="score">Score: 0</div>
+                <div id="gameOver">Game Over!</div>
+                <button id="restartBtn" style="display: none;">Recommencer</button>
+                <div id="controls">Utilisez les flèches du clavier pour jouer</div>
+                <button id="backBtn" class="back-btn">← Retour au site</button>
+            </div>
+
+            <div class="skin-panel">
+                <h2>🎨 Skins</h2>
+                
+                <div class="skin-section">
+                    <h3>Serpent</h3>
+                    <div class="skin-grid" id="snakeSkinGrid">
+                        <!-- Généré par JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="skin-section">
+                    <h3>Fruits</h3>
+                    <div class="skin-grid" id="fruitSkinGrid">
+                        <!-- Généré par JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Serpent d'animation -->
+    <canvas id="snakeAnimation" class="snake-animation"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
